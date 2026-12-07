@@ -1,0 +1,31 @@
+[project]
+name = "agenda-abb"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+]
+
+[tool.poetry]
+name = "agenda-abb"
+version = "0.1.0"
+description = "Agenda telefônica implementada com Árvore Binária de Busca (ABB) para a disciplina de Estruturas de Dados"
+authors = ["Aldrey Sandre"]
+readme = "README.md"
+packages = [{include = "agenda_abb", from = "src"}]
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
