@@ -1,0 +1,38 @@
+[
+  {
+    "nome": "Mariana Costa",
+    "telefone": "(91) 98111-1001",
+    "email": "mariana.costa@ufpa.br",
+    "categoria": "Acadêmico"
+  },
+  {
+    "nome": "Bruno Almeida",
+    "telefone": "(91) 98222-2002",
+    "email": "bruno.almeida@gmail.com",
+    "categoria": "Trabalho"
+  },
+  {
+    "nome": "Zeca Neves",
+    "telefone": "(91) 98333-3003",
+    "email": "zeca.neves@hotmail.com",
+    "categoria": "Pessoal"
+  },
+  {
+    "nome": "Ana Beatriz",
+    "telefone": "(91) 98444-4004",
+    "email": "ana.beatriz@ufpa.br",
+    "categoria": "Acadêmico"
+  },
+  {
+    "nome": "Daniel Souza",
+    "telefone": "(91) 98555-5005",
+    "email": "daniel.souza@empresa.com",
+    "categoria": "Trabalho"
+  },
+  {
+    "nome": "Paula Lima",
+    "telefone": "(91) 98666-6006",
+    "email": "paula.lima@gmail.com",
+    "categoria": "Família"
+  }
+]
